@@ -30,3 +30,8 @@ linux/flutter/ephemeral/
 windows/flutter/ephemeral/
 macos/Flutter/ephemeral/
 ios/Flutter/ephemeral/
+
+# accidental files
+(
+git
+main
